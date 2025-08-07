@@ -1,0 +1,4 @@
+com\example\controller\TimetableController.class
+com\example\TeacherTimetableManagementApplication.class
+com\example\model\TimetableEntry.class
+com\example\service\TimetableService.class
